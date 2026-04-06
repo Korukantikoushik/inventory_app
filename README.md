@@ -65,3 +65,4 @@ Project setup completed
 Item model implemented
 Firestore service layer added
 UI built with StreamBuilder
+Validation and features added
