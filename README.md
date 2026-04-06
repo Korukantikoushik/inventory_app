@@ -62,3 +62,4 @@ APK file included in submission
 
 Reflection document included separately
 Project setup completed
+Item model implemented
