@@ -61,3 +61,4 @@ APK file included in submission
 ## Reflection
 
 Reflection document included separately
+Project setup completed
